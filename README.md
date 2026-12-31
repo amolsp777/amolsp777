@@ -5,7 +5,7 @@
 </p>
 
 <!-- Logo on the left, intro on the right -->
-<a href="https://apshell.com"><img align="left" width="150" src="https://github.com/amolsp777/amolsp777/blob/main/File/AP-logo128.png" alt="AP Shell"/></a>
+<a href="https://apshell.com"><img align="left" width="150" src="https://github.com/amolsp777/amolsp777/blob/main/File/APlogo-dark-white128.png" alt="AP Shell"/></a>
 
 ### Amol Patil · `AP Shell`
 
